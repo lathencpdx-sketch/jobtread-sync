@@ -20,7 +20,8 @@
         "@zenrows/mcp"
       ],
       "env": {
-        "ZENROWS_API_KEY": "${ZENROWS_API_KEY}"
+        "ZENROWS_API_KEY": "${ZENROWS_API_KEY}",
+        "NODE_USE_ENV_PROXY": "1"
       }
     }
   }
